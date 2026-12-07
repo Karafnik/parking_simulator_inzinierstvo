@@ -1,0 +1,7 @@
+{
+  "name": "parking-simulator-inzinierstvo",
+  "version": "2.0.0",
+  "description": "Simulátor parkovacej garáže podľa DNR – Parkovací systém B",
+  "type": "module",
+  "scripts": { "test": "node test/test.js", "start": "python3 -m http.server 8080" }
+}
